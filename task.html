@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Change color</title>
+    <style>
+      #box {
+        height: 200px;
+        width: 200px;
+        background-color: blue;
+        cursor: pointer;
+      }
+      .red {
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="box"></div>
+    <script>
+      var box = document.getElementById("box");
+      var flag = 0;
+      box.onclick = function () {
+        if (flag == 0) {
+          box.style.backgroundColor = "red";
+          flag = 1;
+        } else {
+          box.style.backgroundColor = "blue";
+          flag = 0;
+        }
+      };
+    </script>
+  </body>
+</html>
